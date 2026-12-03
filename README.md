@@ -1,5 +1,5 @@
 <h1 align="center">Piyush Hazari</h1>
-<h3 align="center">Backend Engineer · Java · Spring Boot · Distributed Systems</h3>
+<h3 align="center">Backend Engineer · Java · Spring Boot · Distributed Systems · AI</h3>
 
 <p align="center">
   <i>I design and ship production backend systems that stay reliable under load, and fail gracefully when they don't.</i>
@@ -15,45 +15,56 @@
 
 ## 👨‍💻 About
 
-I'm a backend engineer at **ByteIQ Analytics**, working on **[P-Icube](https://www.p-icube.com)**, a live enterprise diagnostic and assessment platform. My focus is on building APIs that are secure, observable, and easy to maintain. I care most about the unglamorous parts: idempotency, error contracts, schema migrations, and clean boundaries between modules.
+I'm a backend engineer at **ByteIQ Analytics**, where I work on **[P-Icube](https://www.p-icube.com)**, a live enterprise diagnostic and assessment platform used by real customers. I build APIs that are secure, observable, and easy to maintain, and I focus on the details that keep production systems dependable: idempotency, consistent error contracts, versioned schema migrations, and clean module boundaries.
 
-- 🏗️ Spring Boot services with clean layering, centralized error handling, and secure auth (JWT, OAuth 2.0)
-- 💳 Payment flows where correctness matters more than speed
-- 🤖 Pragmatic LLM integrations: structured outputs, validated and parsed into typed objects
-- 🧠 500+ LeetCode problems solved · Gold Badge in Java · Silver Badge in DSA on HackerRank
+I hold a B.Tech in Computer Science & Engineering from GIET, Bhubaneswar (2022–2026). Alongside my backend work, I build applied AI systems, including RAG pipelines and LLM integrations that return validated, structured output.
+
+**What I focus on**
+
+- 🏗️ **Service design:** Spring Boot services with clean layering, centralized error handling, and secure authentication (JWT, OAuth 2.0)
+- 💳 **Payments:** flows where correctness takes priority over speed
+- 🤖 **Applied AI:** RAG pipelines and LLM integrations with schema-validated, typed responses
+- 🧠 **Problem solving:** 500+ LeetCode problems solved · Gold Badge in Java · Silver Badge in DSA on HackerRank
 
 ---
 
 ## 🏢 What I'm Building at Work
 
-**P-Icube** is a multi-portal, production platform used by real customers. My contributions:
+**P-Icube** is a multi-portal, production-grade platform. My contributions include:
 
-| Area | What I built |
+| Area | Contribution |
 |---|---|
-| **Payments** | Razorpay integration with an **idempotency filter**, so retries and double-clicks never cause duplicate charges |
-| **Error handling** | A **global exception handler** with standardized error responses, plus exception propagation from servlet filters into the same handler |
-| **AI** | An **AI news-generation service** using Google Gemini that produces industry-specific news from company and industry inputs |
-| **Data** | **Liquibase** for versioned schema changes and repeatable migrations across environments |
-| **Notifications** | An SMTP-based **email notification service** (Java Mail API) for system events |
-| **Code quality** | Modern Java idioms (Streams, lambdas, method references) for readable, maintainable code |
+| **Payments** | Integrated the **Razorpay** payment gateway and implemented an **idempotency filter** that prevents duplicate charges from retries and repeated submissions, ensuring transaction reliability |
+| **Error Handling** | Designed a **Global Exception Handler** that standardizes error responses across the application, and implemented exception propagation from servlet filters into the same handler for a consistent error contract |
+| **Generative AI** | Developed an **AI news-generation service** using **Google Gemini** that produces industry-specific news from company and industry inputs |
+| **Data Management** | Introduced **Liquibase** for versioned schema changes and repeatable, automated data migrations across environments |
+| **Notifications** | Built an **SMTP-based email notification service** (Java Mail API) for system events and alerts |
+| **Code Quality** | Applied modern Java (Streams, Lambda Expressions, Method References) to keep the codebase clean, readable, and maintainable |
 
 ---
 
 ## 📌 Selected Projects
 
-### 🧠 [JobFit-AI](https://github.com/PiyushHazarii/JobFit-AI)
-An AI-powered **ATS resume analyzer and job-fit matcher**. It evaluates candidate fit against a job description, extracts missing keywords, and produces a **10-point match score** with improvement suggestions.
-`FastAPI` · `React` · `SQLite` · `Groq LLMs`
+### 🔗 [LinkedIn Clone](https://github.com/PiyushHazarii/My-Personal-AI-ChatBot): Full-Stack Microservices Platform
+
+A LinkedIn-style professional networking platform built on a scalable microservices architecture. It uses **JWT and OAuth 2.0** for authentication and authorization, and an **API Gateway, Config Server, and Admin Server** for centralized routing and monitoring. Resilience is handled with **circuit breakers, fallbacks, and rate limiting**, while **Redis caching** improves performance. The frontend uses React (Vite) and Redux.
+
+`Java` · `Spring Boot` · `Microservices` · `React` · `Redux` · `Redis` · `JWT` · `OAuth 2.0`
+
+### 🤖 [Piyush AI](https://github.com/PiyushHazarii/My-Personal-AI-ChatBot): Personal RAG Chatbot
+
+A Retrieval-Augmented Generation chatbot that answers questions exclusively about me, using my resume, marksheets, and GitHub portfolio as its knowledge base. It generates **384-dimensional embeddings** (Sentence Transformers `all-MiniLM-L6-v2`) stored in **Qdrant**, and applies document-specific chunking strategies with `chunk_type` metadata for accurate retrieval. Strict **guardrails** reject unrelated queries and prompt-injection attempts, and a fixed fallback answer prevents hallucination. Responses are generated through the **Groq API**.
+
+`FastAPI` · `Qdrant` · `React` · `Sentence Transformers` · `Groq`
+
+### 🧠 [JobFit-AI](https://github.com/PiyushHazarii/JobFit-AI): Resume Matcher & ATS Optimizer
+A full-stack application that matches a resume against a job description and returns an **ATS compatibility score out of 10** and a **match percentage**. It identifies matched skills, critical missing keywords, and experience and education gaps, and provides actionable edit suggestions. **Pydantic schemas** enforce validated, consistent JSON from the LLM. Resume text is extracted from PDF/DOCX files and analysis history is stored in SQLite.
+
+`FastAPI` · `React` · `SQLite` · `Pydantic` · `Groq`
 
 ### 💳 [SpringBoot-Razor-Pay-Integration](https://github.com/PiyushHazarii/SpringBoot-Razor-Pay-Integration)
 A Spring Boot implementation of the Razorpay payment flow, the same reliability-first approach I apply to payments in production.
 `Java` · `Spring Boot` · `Razorpay`
-
-### ☕ [Spring-Boot](https://github.com/PiyushHazarii/Spring-Boot) · [Java-8](https://github.com/PiyushHazarii/Java-8)
-Hands-on repositories covering Spring Boot fundamentals and modern Java (Streams, lambdas, functional interfaces).
-
-### 🧩 [LeetCode-Me](https://github.com/PiyushHazarii/LeetCode-Me)
-My problem-solving journal in Java. I treat DSA as engineering fundamentals, not interview prep alone.
 
 ---
 
@@ -69,16 +80,23 @@ My problem-solving journal in Java. I treat DSA as engineering fundamentals, not
 
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![OAuth 2.0](https://img.shields.io/badge/OAuth%202.0-3C3C3D?style=for-the-badge&logo=auth0&logoColor=white)
 
-**Data & Messaging**
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+
+**Databases & Migrations**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
 ![Liquibase](https://img.shields.io/badge/Liquibase-2962FF?style=for-the-badge&logo=liquibase&logoColor=white)
 
 **Cloud & DevOps**
@@ -88,23 +106,17 @@ My problem-solving journal in Java. I treat DSA as engineering fundamentals, not
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-**AI**
+> **AWS services:** EC2 · S3 · CloudFront (CDN) · Load Balancer · ACM · RDS
+
+**Generative AI**
 
 ![Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI%20APIs-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white)
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PiyushHazarii&layout=compact&hide_border=true" alt="Top languages" />
-  <img height="160" src="https://streak-stats.demolab.com/?user=PiyushHazarii&hide_border=true" alt="Streak stats" />
-</p>
-
----
+> **Focus areas:** RAG · Embeddings & Semantic Search · Document Chunking · Prompt Engineering · Structured LLM Output
 
 ## 🤝 Let's Connect
 
